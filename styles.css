@@ -1,0 +1,32 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color:black
+}
+
+h1{
+    color: #ffff;
+    text-align: center;
+    margin-top: 30px;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+    background-color: cadetblue;
+    margin: 60px;
+    color: #ffff;
+    font-weight: 900;
+    border: gray;
+}
+
+button:hover{
+    color:black ;
+    background-color: rgb(121, 160, 146);
+    transition: 0.10sec ease-out;
+}
